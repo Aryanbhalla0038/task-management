@@ -1,0 +1,57 @@
+# Task Management System - .gitignore
+
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+dist/
+*.egg-info/
+
+# Executables
+*.exe
+*.out
+task_manager
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pot
+.Python
+env/
+venv/
+.env
+*.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# JSON exports
+tasks.json
+
+# OS files
+Thumbs.db
+.DS_Store
+*.backup
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile~
+
+# Documentation
+docs/_build/
